@@ -9,3 +9,7 @@ test('clamp restricts value to [min, max]', () => {
   assert.equal(clamp(1, 1, 10), 1);
   assert.equal(clamp(10, 1, 10), 10);
 });
+
+test('clamp throws RangeError when min > max', () => {
+  assert.throws(() => clamp(5, 10, 1), RangeError);
+});
