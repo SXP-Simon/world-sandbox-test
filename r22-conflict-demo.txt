@@ -1,3 +1,6 @@
 # Round 22 Merge Conflict Recovery Demo
 version=2-main-hotfix
 owner=main-branch
+version=2-feature-r22
+owner=feature-branch
+feature_note=keep-both-values
