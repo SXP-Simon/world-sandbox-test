@@ -1,3 +1,3 @@
 # Round 22 Merge Conflict Recovery Demo
-version=1
-owner=base
+version=2-main-hotfix
+owner=main-branch
